@@ -1,0 +1,149 @@
+@font-face{
+    font-family: tanaz;
+    src: url('font/Vazir-Bold.ttf');
+}
+@font-face{
+    font-family: light;
+    src: url('font/Vazir-Light.ttf');
+}
+
+
+body{
+    margin: 0px;
+    padding: 0px;
+    font-family: tanaz;
+    direction: rtl;
+   
+}
+ul{
+    list-style-type: none;
+    /* margin: 0px; */
+    padding: 0px;
+    overflow: hidden;
+    margin-right: 58px;
+    margin-top: 31px;
+    font-family: tanaz;
+    font-size: 25;
+}
+ul li{
+    float: right;
+}
+ul li a{
+    display: inline-block;
+    color: black;
+    text-align: center;
+    padding: 24px  25px;
+    text-decoration: none;
+}
+ul li a:hover{
+    color: #f9a602;
+    
+    text-decoration-line: underline;
+    text-decoration-color:   #f9a602;
+    
+    
+}
+.img1{
+    width: 5%;
+    float: left;
+    margin-top: 18px;
+    margin-right: 280px;
+
+}
+.div_img{
+    position: relative;
+    width: 100%;
+  text-align: center;
+  
+}
+#img2{
+    width: 95%;
+    /* height: 100px; */
+    /* object-fit: cover; */
+    box-shadow: 4px 9px 8px rgba(14, 14, 14, 0.288);
+    border-radius: 12px;
+}
+.table{
+    border-spacing: 47px;
+    margin: auto;
+
+}
+.th{
+    border: 1px solid rgb(201 197 197 / 1%);
+    padding: 20px 20px;
+    width: 200px;
+    height: 200px;
+    box-shadow: 2px 1px 4px #c3b8b8;
+}
+#tbl{
+    border-spacing: 20px;
+    margin: auto;
+}
+/* #thr{
+    border-radius: 2px;
+
+   
+} */
+.img10{
+ width: 250px; 
+ height: 250px;
+ border-radius: 20px;
+ box-shadow: 2px 1px 4px #c3b8b8;
+
+}
+#tbl2{
+    border-spacing:  0px 1px;
+    margin: auto;
+    text-align: center;
+}
+.thr2{
+/* border: 2px solid red; */
+width: 500px;
+height: 20px;
+/* text-align: center; */
+color: white;
+}
+#a1{
+    text-decoration: none;
+    color: white;
+    
+}
+#a1:hover{
+    text-decoration: underline;
+    text-decoration-color:#f9a602;
+}
+#a2{
+    text-decoration: none;
+    color: white;
+    
+}
+#a2:hover{
+    text-decoration: underline;
+    text-decoration-color:#f9a602;
+}
+#a3{
+    text-decoration: none;
+    color: white;
+    
+}
+#a3:hover{
+    text-decoration: underline;
+    text-decoration-color:#f9a602;
+}
+.td{
+    /* border: 2px solid red; */
+   width: 500px;
+   height: 20px;
+  text-align: center;
+   color: white;
+}
+.td1{
+    /* border: 2px solid red; */
+    width: 500px;
+    height: 20px;
+   text-align: center;
+    color: white;
+}
+
+
+
